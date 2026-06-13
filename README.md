@@ -1,4 +1,3 @@
-https://habit-tracker-omega-ruby.vercel.app/
 
 # Habit Tracker
 
