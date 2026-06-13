@@ -1,3 +1,5 @@
+https://habit-tracker-omega-ruby.vercel.app/
+
 # Habit Tracker
 
 A beautiful habit tracking web app with spreadsheet-style grid and rich charts, built with Next.js, Supabase, and Tailwind CSS.
